@@ -4,7 +4,7 @@ desc: |-
   颜色：🟢 可用 / 🟠 受限或需验证 / 🔴 不可用或被拦截 / ⚪️ 未知。
   顺序：AI（含 Meta AI）→ 社交与账号（TikTok、Meta 全家桶、Google）→ 流媒体。
   这是网络层的启发式检测，网站改版后可能需要更新脚本；AI 服务另含 ipjudge.org 的官方区域 / IP 类型判断。
-  使用前请把文件里的 freemanvip 替换为你的 GitHub 用户名。
+
 
 tiles:
   - name: APP-ChatGPT

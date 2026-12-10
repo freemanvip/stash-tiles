@@ -1,0 +1,239 @@
+name: Global Availability Pack
+desc: |-
+  AI、社交 / 账号、流媒体服务的可用性检测，每个服务一个独立磁贴（折叠进「第三方服务」面板）。
+  颜色：🟢 可用 / 🟠 受限或需验证 / 🔴 不可用或被拦截 / ⚪️ 未知。
+  顺序：AI（含 Meta AI）→ 社交与账号（TikTok、Meta 全家桶、Google）→ 流媒体。
+  这是网络层的启发式检测，网站改版后可能需要更新脚本；AI 服务另含 ipjudge.org 的官方区域 / IP 类型判断。
+  使用前请把文件里的 YOUR_GITHUB_USER 替换为你的 GitHub 用户名。
+
+tiles:
+  - name: APP-ChatGPT
+    interval: 3600
+    title: "ChatGPT"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://chatgpt.com"
+    collapsed: true
+    argument: '{"name":"chatgpt","debug":false}'
+  - name: APP-Codex
+    interval: 3641
+    title: "Codex"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://chatgpt.com/codex"
+    collapsed: true
+    argument: '{"name":"codex","debug":false}'
+  - name: APP-Claude
+    interval: 3682
+    title: "Claude"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=claude.ai&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://claude.ai"
+    collapsed: true
+    argument: '{"name":"claude","debug":false}'
+  - name: APP-Grok
+    interval: 3723
+    title: "Grok"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=grok.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://grok.com"
+    collapsed: true
+    argument: '{"name":"grok","debug":false}'
+  - name: APP-Gemini
+    interval: 3764
+    title: "Gemini"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://gemini.google.com"
+    collapsed: true
+    argument: '{"name":"gemini","debug":false}'
+  - name: APP-Copilot
+    interval: 3805
+    title: "Copilot"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=copilot.microsoft.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://copilot.microsoft.com"
+    collapsed: true
+    argument: '{"name":"copilot","debug":false}'
+  - name: APP-MetaAI
+    interval: 3846
+    title: "Meta AI (Muse)"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=meta.ai&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.meta.ai"
+    collapsed: true
+    argument: '{"name":"metaai","debug":false}'
+  - name: APP-TikTok
+    interval: 3887
+    title: "TikTok"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=tiktok.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.tiktok.com"
+    collapsed: true
+    argument: '{"name":"tiktok","debug":false}'
+  - name: APP-Facebook
+    interval: 3928
+    title: "Facebook"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=facebook.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.facebook.com"
+    collapsed: true
+    argument: '{"name":"facebook","debug":false}'
+  - name: APP-Instagram
+    interval: 3969
+    title: "Instagram"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=instagram.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.instagram.com"
+    collapsed: true
+    argument: '{"name":"instagram","debug":false}'
+  - name: APP-WhatsApp
+    interval: 4010
+    title: "WhatsApp"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=whatsapp.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://web.whatsapp.com"
+    collapsed: true
+    argument: '{"name":"whatsapp","debug":false}'
+  - name: APP-Messenger
+    interval: 4051
+    title: "Messenger"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=messenger.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.messenger.com"
+    collapsed: true
+    argument: '{"name":"messenger","debug":false}'
+  - name: APP-Threads
+    interval: 4092
+    title: "Threads"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=threads.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.threads.com"
+    collapsed: true
+    argument: '{"name":"threads","debug":false}'
+  - name: APP-Google
+    interval: 4133
+    title: "Google 账号"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=google.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://accounts.google.com"
+    collapsed: true
+    argument: '{"name":"google","debug":false}'
+  - name: APP-GVoice
+    interval: 4174
+    title: "Google Voice"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=voice.google.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://voice.google.com"
+    collapsed: true
+    argument: '{"name":"gvoice","debug":false}'
+  - name: APP-YouTube
+    interval: 4215
+    title: "YouTube"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=youtube.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.youtube.com"
+    collapsed: true
+    argument: '{"name":"youtube","debug":false}'
+  - name: APP-Netflix
+    interval: 4256
+    title: "Netflix"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=netflix.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.netflix.com"
+    collapsed: true
+    argument: '{"name":"netflix","debug":false}'
+  - name: APP-Disney
+    interval: 4297
+    title: "Disney+"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=disneyplus.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.disneyplus.com"
+    collapsed: true
+    argument: '{"name":"disney","debug":false}'
+  - name: APP-Spotify
+    interval: 4338
+    title: "Spotify"
+    content: "检测中…"
+    icon: "https://www.google.com/s2/favicons?domain=spotify.com&sz=128"
+    backgroundColor: "#6B7280"
+    url: "https://www.spotify.com"
+    collapsed: true
+    argument: '{"name":"spotify","debug":false}'
+
+script-providers:
+  APP-ChatGPT:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Codex:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Claude:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Grok:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Gemini:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Copilot:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-MetaAI:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-TikTok:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Facebook:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Instagram:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-WhatsApp:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Messenger:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Threads:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Google:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-GVoice:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-YouTube:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Netflix:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Disney:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400
+  APP-Spotify:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/app-checks.js
+    interval: 86400

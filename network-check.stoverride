@@ -1,0 +1,280 @@
+name: 国际网络与IP安全检测
+desc: |-
+  每个检测站一个独立磁贴（折叠进「第三方服务」面板），按功能分组、综合类在前。
+  - 【总览】【脚本】开头的磁贴会实际检测并显示 🟢低风险 / 🟠中风险 / 🔴高风险 / ⚪️未知。
+  - 其余为跳转型磁贴（蓝灰色）：点击打开对应网站，结果请在网页里看，不判定风险。
+  使用前请把文件里的 YOUR_GITHUB_USER 替换为你的 GitHub 用户名。
+  风险数据来自 ipapi.is 与 ipjudge.org。
+
+tiles:
+  - name: NET-Summary
+    interval: 900
+    title: "【总览】网络总览"
+    content: "检测中…（节点 / 延迟 / 纯净度 / IPv6 / 一致性 / IP 变化）"
+    icon: "antenna.radiowaves.left.and.right"
+    backgroundColor: "#6B7280"
+    url: "https://ipjudge.org/"
+    collapsed: true
+    argument: '{"mode":"summary","group":"","airport":"","debug":false}'
+  - name: NET-Consistency
+    interval: 1800
+    title: "【脚本】多源一致性"
+    content: "检测中…（多来源 IP / 国家 / ASN / IPv6 / DNS）"
+    icon: "arrow.triangle.2.circlepath"
+    backgroundColor: "#6B7280"
+    url: "https://browserleaks.com/ip"
+    collapsed: true
+    argument: '{"mode":"consistency","debug":false}'
+  - name: NET-Risk
+    interval: 3600
+    title: "【脚本】IP 纯净度"
+    content: "检测中…（机房 / 代理 / VPN / 原生 / 评分）"
+    icon: "shield.lefthalf.filled"
+    backgroundColor: "#6B7280"
+    url: "https://ipjudge.org/"
+    collapsed: true
+    argument: '{"mode":"risk","debug":false}'
+  - name: NET-Change
+    interval: 600
+    title: "【脚本】IP 变化提醒"
+    content: "检测中…（与上次出口 IP 对比，变化时通知）"
+    icon: "bell.badge"
+    backgroundColor: "#6B7280"
+    url: "https://browserleaks.com/ip"
+    collapsed: true
+    argument: '{"mode":"change","debug":false}'
+  - name: NET-CF
+    interval: 7200
+    title: "【脚本】Cloudflare 挑战"
+    content: "检测中…（是否触发验证 / 被拦截）"
+    icon: "cloud"
+    backgroundColor: "#6B7280"
+    url: "https://www.cloudflare.com/"
+    collapsed: true
+    argument: '{"mode":"cf","debug":false}'
+  - name: L-BrowserScan
+    interval: 86400
+    title: "【综合】BrowserScan"
+    content: "IP、DNS、WebRTC、浏览器指纹综合检测"
+    icon: "https://www.google.com/s2/favicons?domain=browserscan.net&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://www.browserscan.net/zh"
+    collapsed: true
+  - name: L-Whoer
+    interval: 86400
+    title: "【综合】Whoer"
+    content: "匿名度、IP、DNS、WebRTC 综合检测"
+    icon: "https://www.google.com/s2/favicons?domain=whoer.net&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://whoer.net/zh"
+    collapsed: true
+  - name: L-IP120
+    interval: 86400
+    title: "【综合】IP120"
+    content: "中文 IP 风险、DNS、WebRTC、指纹检测"
+    icon: "https://www.google.com/s2/favicons?domain=ip120.cn&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://ip120.cn/env/"
+    collapsed: true
+  - name: L-IPPure
+    interval: 86400
+    title: "【综合】IPPure"
+    content: "IP 风险、代理特征、指纹与泄漏检测"
+    icon: "https://www.google.com/s2/favicons?domain=ippure.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://ippure.com/"
+    collapsed: true
+  - name: L-ChaLa
+    interval: 86400
+    title: "【综合】CHA.LA"
+    content: "IP 纯净度、代理 / VPN 检测与场景测试"
+    icon: "https://www.google.com/s2/favicons?domain=cha.la&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://www.cha.la/en/tools/scenarios"
+    collapsed: true
+  - name: L-NetCoffee
+    interval: 86400
+    title: "【综合】net.coffee"
+    content: "网络工具箱"
+    icon: "https://www.google.com/s2/favicons?domain=net.coffee&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://net.coffee/"
+    collapsed: true
+  - name: L-IPNetCoffee
+    interval: 86400
+    title: "【综合】国内外分流 IP"
+    content: "检测国内 / 国外访问各自走的出口 IP"
+    icon: "https://www.google.com/s2/favicons?domain=net.coffee&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://ip.net.coffee/"
+    collapsed: true
+  - name: L-BL-IP
+    interval: 86400
+    title: "【IP】BrowserLeaks IP"
+    content: "公网 IP、归属地、ISP、ASN 及 IPv6"
+    icon: "https://www.google.com/s2/favicons?domain=browserleaks.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://browserleaks.com/ip"
+    collapsed: true
+  - name: L-IPinfo
+    interval: 86400
+    title: "【IP】IPinfo"
+    content: "IP 归属地、ISP、ASN 及网络组织"
+    icon: "https://www.google.com/s2/favicons?domain=ipinfo.io&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://ipinfo.io/what-is-my-ip"
+    collapsed: true
+  - name: L-IPOK
+    interval: 86400
+    title: "【风险】IPOK"
+    content: "IP 纯净度、欺诈风险、原生 IP 检测"
+    icon: "https://www.google.com/s2/favicons?domain=ipok.io&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://ipok.io/"
+    collapsed: true
+  - name: L-IPJudge
+    interval: 86400
+    title: "【风险】IP Judge"
+    content: "住宅 / 机房、纯净度评分、AI 平台可用性"
+    icon: "https://www.google.com/s2/favicons?domain=ipjudge.org&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://ipjudge.org/"
+    collapsed: true
+  - name: L-BL-DNS
+    interval: 86400
+    title: "【DNS】BrowserLeaks DNS"
+    content: "DNS 解析服务器及泄漏检测"
+    icon: "https://www.google.com/s2/favicons?domain=browserleaks.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://browserleaks.com/dns"
+    collapsed: true
+  - name: L-DNSLeakTest
+    interval: 86400
+    title: "【DNS】DNSLeakTest"
+    content: "标准 / 扩展 DNS 泄漏测试"
+    icon: "https://www.google.com/s2/favicons?domain=dnsleaktest.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://dnsleaktest.com/"
+    collapsed: true
+  - name: L-BL-WebRTC
+    interval: 86400
+    title: "【WebRTC】BrowserLeaks WebRTC"
+    content: "浏览器 WebRTC 非预期 IP 暴露检测"
+    icon: "https://www.google.com/s2/favicons?domain=browserleaks.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://browserleaks.com/webrtc"
+    collapsed: true
+  - name: L-TestIPv6
+    interval: 86400
+    title: "【IPv6】test-ipv6.com"
+    content: "IPv6 连通性与就绪度测试"
+    icon: "https://www.google.com/s2/favicons?domain=test-ipv6.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://test-ipv6.com/"
+    collapsed: true
+  - name: L-BL-JS
+    interval: 86400
+    title: "【指纹】BrowserLeaks JavaScript"
+    content: "浏览器 JS 环境、语言、时区等信息"
+    icon: "https://www.google.com/s2/favicons?domain=browserleaks.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://browserleaks.com/javascript"
+    collapsed: true
+  - name: L-BL-TLS
+    interval: 86400
+    title: "【指纹】BrowserLeaks TLS"
+    content: "TLS 客户端指纹检测"
+    icon: "https://www.google.com/s2/favicons?domain=browserleaks.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://browserleaks.com/tls"
+    collapsed: true
+  - name: L-BL-TCP
+    interval: 86400
+    title: "【指纹】BrowserLeaks TCP/IP"
+    content: "TCP/IP 指纹（服务端看到的系统特征）"
+    icon: "https://www.google.com/s2/favicons?domain=browserleaks.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://browserleaks.com/tcp"
+    collapsed: true
+  - name: L-BL-Geo
+    interval: 86400
+    title: "【指纹】BrowserLeaks 定位"
+    content: "浏览器地理定位与 IP 位置对比"
+    icon: "https://www.google.com/s2/favicons?domain=browserleaks.com&sz=128"
+    backgroundColor: "#4A6FA5"
+    url: "https://browserleaks.com/geo"
+    collapsed: true
+
+script-providers:
+  NET-Summary:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    interval: 86400
+  NET-Consistency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    interval: 86400
+  NET-Risk:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    interval: 86400
+  NET-Change:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    interval: 86400
+  NET-CF:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    interval: 86400
+  L-BrowserScan:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-Whoer:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-IP120:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-IPPure:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-ChaLa:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-NetCoffee:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-IPNetCoffee:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-BL-IP:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-IPinfo:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-IPOK:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-IPJudge:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-BL-DNS:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-DNSLeakTest:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-BL-WebRTC:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-TestIPv6:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-BL-JS:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-BL-TLS:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-BL-TCP:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400
+  L-BL-Geo:
+    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    interval: 86400

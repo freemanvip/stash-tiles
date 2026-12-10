@@ -3,7 +3,7 @@ desc: |-
   每个检测站一个独立磁贴（折叠进「第三方服务」面板），按功能分组、综合类在前。
   - 【总览】【脚本】开头的磁贴会实际检测并显示 🟢低风险 / 🟠中风险 / 🔴高风险 / ⚪️未知。
   - 其余为跳转型磁贴（蓝灰色）：点击打开对应网站，结果请在网页里看，不判定风险。
-  使用前请把文件里的 YOUR_GITHUB_USER 替换为你的 GitHub 用户名。
+  使用前请把文件里的 freemanvip 替换为你的 GitHub 用户名。
   风险数据来自 ipapi.is 与 ipjudge.org。
 
 tiles:
@@ -207,74 +207,74 @@ tiles:
 
 script-providers:
   NET-Summary:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/net-checks.js
     interval: 86400
   NET-Consistency:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/net-checks.js
     interval: 86400
   NET-Risk:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/net-checks.js
     interval: 86400
   NET-Change:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/net-checks.js
     interval: 86400
   NET-CF:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/net-checks.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/net-checks.js
     interval: 86400
   L-BrowserScan:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-Whoer:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-IP120:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-IPPure:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-ChaLa:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-NetCoffee:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-IPNetCoffee:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-BL-IP:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-IPinfo:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-IPOK:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-IPJudge:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-BL-DNS:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-DNSLeakTest:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-BL-WebRTC:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-TestIPv6:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-BL-JS:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-BL-TLS:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-BL-TCP:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
   L-BL-Geo:
-    url: https://fastly.jsdelivr.net/gh/YOUR_GITHUB_USER/stash-tiles@main/script/link.js
+    url: https://fastly.jsdelivr.net/gh/freemanvip/stash-tiles@main/script/link.js
     interval: 86400
